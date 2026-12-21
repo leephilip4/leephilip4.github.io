@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Philip Wangai | comp sci portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+       
+        <nav>
+            <div class="nav-inner">
+                <div class="logo">Philip<span>Wangai.dev</span></div>
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+        <main class="container">
+            <section class="hero" id="about">
+                <div>
+                    <span class="tag-pill">Diploma in Computer Science (Level 6)</span>
+                    <h1>Hi, I'm <span>Philip Wangai, </span> Software &amp; Database Builder. </h1>
+                    <p>
+                        Based in Kirinyaga,Kenya, I design practical web portals, normalized SQL Databases,
+                        networking calculators, and workflow diagrams tailored for local healthcare, agriculture,
+                        transport, and ISP operations.
+                    </p>
+                    <div class="btn-row">
+                        <a href="#projects" class="btn btn-primary">Explore my 6 projects</a>
+                        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+                    </div>
+                </div>
+                <div class="profile-card">
+                    <h3>Developer snapshot</h3>
+                    <ul class="info-list">
+                        <li><span>Name:</span> Philip Wangai</li>
+                        <li><span>Location:</span> Kirinyaga, Kenya</li>
+                        <li><span>Qualification:</span><strong> CS Diploma (Level 6)</strong></li>
+                        <li><span>Primary Stack:</span><strong> VS Code, draw.io, Excel</strong></li>
+                        <li><span>Availability:</span><strong> Open to Attachment &amp; Projects</strong></li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="skills">
+                <h2 class="section-title">Technical Skills</h2>
+                <p class="section-sub">Core compeetncies trough hands-on Level 6 coursework and full-stack capstones. </p>
+
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <h3>Frontend Web Development</h3>
+                        <div class="skill-tags">
+                            <li><span>HTML5</span></li>
+                            <li><span>CSS3 Grid &amp; Flexbox</span></li>
+                            <li><span>Responsive UI</span></li>
+                            <li><span>Vanilla JavaScript</span></li>
+                            <li><span>Regex Validation</span></li>
+                            <li><span>localStorage API</span></li>
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <h3>Database Systems</h3>
+                        <div class="skill-tags">
+                           <li> <span>Relational Design (3NF)</span></li>
+                           <li> <span>MySQL / SQL</span></li>
+                           <li> <span>INNER &amp; LEFT JOIN</span></li>
+                           <li> <span>GROUP BY &amp; HAVING</span></li>
+                           <li> <span>Constraints &amp; Keys</span></li>
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <h3>Networking &amp; OS</h3>
+                        <div class="skill-tags">
+                            <li><span>IPv4 CIDR Subnetting</span></li>
+                           <li> <span>Bitwise Mask Math</span></li>
+                            <li><span>DNS Troubleshooting</span></li>
+                            <li><span>NOC SLA workflows</span></li>
+                            <li><span>OS Fundamentals</span></li>
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <h3>Systems Analysis &amp; Data</h3>
+                        <div class="skill-tags">
+                            <li><span>ERD Diagrams</span></li>
+                           <li> <span>Data Flow (DFD)</span></li>
+                           <li> <span>System Flowcharts</span></li>
+                           <li> <span>Excel SUMIFS / Pivot</span></li>
+                           <li> <span>CSV Data Exports</span></li>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="projects">
+                <h2 class="section-title">Featured Capstone Projects</h2>
+                <p class="section-sub">Filter by discipline and click any project to inspect its architecture and features.</p>
+                <div class="filter-bar">
+                    <button type="button" class="filter-btn active" data-filter="ALL">All Projects (6)</button>
+                    <button type="button" class="filter-btn" data-filter="WEB">Web Portals</button>
+                    <button type="button" class="filter-btn " data-filter="SQL &amp; Databases">SQL &amp; Databases</button>
+                    <button type="button" class="filter-btn" data-filter="NET">Networking &amp; Tools</button>
+                </div>
+                <div class="projects-grid" id="projectsGrid"></div>
+            </section>
+            <section id="contact">
+                <h2 class="section-title">Contact &amp; Collaborations</h2>
+                <p class="section-sub">Reach out for industrial attachment opportunities, web builds, or database projects.</p>
+                <div class="contact-grid">
+                    <div class="profile-card">
+                        <h3>Direct Details</h3>
+                        <ul class="info-list">
+                            <li><span>Developer</span><strong>Philip Wangai</strong></li>
+                            <li><span>Email</span><strong>leephilip697@gmail.com</strong></li>
+                            <li><span>County</span><strong>Kirinyaga County, Kenya</strong></li>
+                            <li><span>Focus Areas</span><strong>Web Apps, SQL, IT Support</strong></li>
+                        </ul>
+                    </div>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="senderName">Your Name / Organization</label>
+                            <input type="text" id="senderName" placeholder="john mwangi" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="senderEmail">Email Address</label>
+                            <input type="email" id="senderEmail" placeholder="name@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="senderMessage">Message</label>
+                            <textarea id="senderMessage" rows="3" placeholder="tell me about your project......" required></textarea>
+                        </div>
+                        <div class="form-feedback" id="formFeedback"></div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+            </section>
+        </main>
+        <footer>
+            &copy; 2026 Philip Wangai &bull; Built in Kirinyaga, Kenya with HTML5, CSS3 &amp; Vanilla JavaScript.
+        </footer>
+        <div class="modal-backdrop" id="projectModal">
+            <div class="modal-box">
+                <h3 id="modalTitle">Project Title</h3>
+                <p id="modalDesc">Project summary goes here.</p>
+                <ul id="modalHighlights"></ul>
+                <button type="button" class="btn btn-primary" id="closeModalBtn" style="width: 100%;">Close Case Study</button>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
